@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="quiz-card" aria-labelledby="quiz-title">
+    <p class="eyebrow">JavaScript &amp; the DOM</p>
+    <h1 id="quiz-title">Web Development Quiz</h1>
+    <p id="progress" class="progress" aria-live="polite"></p>
+
+    <section aria-labelledby="question-text">
+      <h2 id="question-text"></h2>
+      <div id="answer-choices" class="answer-grid"></div>
+    </section>
+
+    <p id="feedback" class="feedback" aria-live="polite"></p>
+    <button id="next-button" class="next-button" type="button" disabled>
+      Next Question
+    </button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
